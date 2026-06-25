@@ -1,22 +1,56 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Dashboard</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dashboard — Login System</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="container">
+<main class="page">
+    <header class="topbar">
+        <h1 class="brand">Dashboard</h1>
+        <div class="top-actions">
+            <div class="theme-toggle">
+                <label class="switch">
+                    <input id="themeToggleHeader" type="checkbox">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <button id="logoutBtn" class="btn-ghost">Logout</button>
+        </div>
+    </header>
 
-    <h2 id="welcome"></h2>
+    <section class="card dashboard-card">
+        <h2 id="welcome"></h2>
 
-    <p id="email"></p>
+        <div class="info-grid">
+            <div class="info">
+                <strong>Full name</strong>
+                <div id="fullname"></div>
+            </div>
+            <div class="info">
+                <strong>Username</strong>
+                <div id="usernameDisplay"></div>
+            </div>
+            <div class="info">
+                <strong>Email</strong>
+                <div id="email"></div>
+            </div>
+            <div class="info">
+                <strong>Current time</strong>
+                <div id="currentTime"></div>
+            </div>
+            <div class="info">
+                <strong>Last login</strong>
+                <div id="lastLogin"></div>
+            </div>
+        </div>
 
-    <button onclick="logout()">
-        Logout
-    </button>
+    </section>
 
-</div>
+</main>
 
 <script src="dashboard.js"></script>
 
